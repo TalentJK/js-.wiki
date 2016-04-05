@@ -1,4 +1,5 @@
 // 该代码来自http://www.ghugo.com/mobile-h5-fluid-layout-for-iphone6/
+
 (function (doc, win) {
     // 分辨率Resolution适配
     var docEl = doc.documentElement,
